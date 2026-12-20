@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="bded73c8-ff64-4b4f-99bb-d781b3d6e786">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтвкаНДС" category="Ref">
+				<xr:TypeId>496b95e1-785c-42b1-bc01-6b2937ee2647</xr:TypeId>
+				<xr:ValueId>fe8a91d2-f8fb-4026-b3c9-491fcc6d0bf6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтвкаНДС" category="Manager">
+				<xr:TypeId>6f4fcaf4-3c15-418a-9c17-f27d2745a21f</xr:TypeId>
+				<xr:ValueId>8d97d45d-a5c3-449e-a70c-f0a9b9e4069c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтвкаНДС" category="List">
+				<xr:TypeId>152d001f-1911-45eb-90b0-5777d71d9fc5</xr:TypeId>
+				<xr:ValueId>ea08a371-e8e2-4226-b016-00be38e9568c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СтвкаНДС</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ствка НДС</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>ТЗ №5</Comment>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ставки НДС</v8:content>
+				</v8:item>
+			</ListPresentation>
+			<ExtendedListPresentation>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ставки НДС</v8:content>
+				</v8:item>
+			</ExtendedListPresentation>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9b026f11-3e56-4a1b-a1ec-f3f694beb4f7">
+				<Properties>
+					<Name>БезНДС</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Без НДС</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5b41b936-f1ba-4f97-883a-dc3ceee64914">
+				<Properties>
+					<Name>НДС0</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>0</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a4b47e01-c20e-4634-b67d-15dbccecb922">
+				<Properties>
+					<Name>НДС10</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>10</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="284e1333-44a3-4b56-87f9-6077ea57672e">
+				<Properties>
+					<Name>НДС18</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС18</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c3558193-6933-4714-8035-a6d9deb389d0">
+				<Properties>
+					<Name>НДС20</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС20</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="13c373d6-efcd-42d7-b98f-a559f7ea5e88">
+				<Properties>
+					<Name>НДС22</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>22</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТЗ №5 ФилаткинАВ</Comment>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
